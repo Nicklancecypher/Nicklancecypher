@@ -69,8 +69,7 @@ My best ideas start as sketches that accidentally turn into deployments.
 ## Featured Projects
 
 ###  AI & Automation  
-- **[smart-dashboard-ai]**  
-  Real-time AI-powered business intelligence dashboard.  
+  
 
 - **[ai-patient-monitoring](https://github.com/YourUsername/ai-patient-monitoring)**  
   Remote health monitoring with AI detection and Flask dashboard.  
